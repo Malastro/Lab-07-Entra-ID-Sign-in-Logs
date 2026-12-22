@@ -508,7 +508,7 @@ El script permite agilizar la investigación sin tener que revisar manualmente l
 Para utilizar la herramienta de investigación, es necesario contar con Python 3 y la biblioteca **Pandas**:
 
 ```bash
-pip install pandas
+pip install -r requirements.txt
 ```
 
 Una vez instalada la dependencia, el script se ejecuta desde el directorio raíz del laboratorio mediante:

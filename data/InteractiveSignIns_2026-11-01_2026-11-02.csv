@@ -1,4 +1,3 @@
-
 "Fecha (UTC)","Usuario","Nombre de usuario","Aplicación","Recurso","Estado","Código de error de inicio de sesión","Motivo del error","Requisito de autenticación","Acceso condicional","Aplicación cliente","Explorador","Sistema operativo","Administrada","Conforme","Dirección IP","Ubicación"
 "2026-11-02T18:09:01Z","Antonio Recio","arecio@montepinar.es","My Profile","Microsoft Graph","Error","53003","Access has been blocked by Conditional Access policies. The access policy does not allow token issuance.","Autenticación multifactor","Error","Explorador","Chrome 156.0.0","Windows10","false","false","192.168.10.50","Madrid, Comunidad de Madrid, ES"
 "2026-11-02T17:58:16Z","Antonio Recio","arecio@montepinar.es","My Profile","Microsoft Graph","Correcto","","Other.","Autenticación multifactor","Correcto","Explorador","Chrome 156.0.0","Windows10","false","false","192.168.10.50","Madrid, Comunidad de Madrid, ES"
