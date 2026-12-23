@@ -1,5 +1,12 @@
 # Lab-07-Entra-ID-Sign-in-Logs
 
+## Resumen
+
+- **Problema:** Había intentos de acceso fallidos sin una causa clara.
+- **Solución:** Investigación con los registros de inicio de sesión de Microsoft Entra ID y un script de Python para filtrar eventos por usuario o código de error.
+- **Resultado:** En 15 eventos se distinguieron contraseña incorrecta (`50126`), MFA sin completar (`500121`) y bloqueo por Acceso Condicional (`53003`).
+- **Límites:** Eventos generados a propósito con un solo usuario de prueba. No usa un SIEM ni alertas automáticas.
+
 ## 1. Descripción del proyecto
 
 Este laboratorio está inspirado en el capítulo 6 de la primera temporada de *La que se avecina*: **«Un voyeur, una inspección y una tarjeta de crédito»**.
